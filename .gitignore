@@ -1,0 +1,15 @@
+node_modules
+.next
+<<<<<<< HEAD
+.env.local
+.env
+=======
+.env
+.env.local
+>>>>>>> 991bd544865eb2aa10a375eff6db3a7ab01a16d4
+out
+dist
+build
+coverage
+*.log
+.DS_Store
